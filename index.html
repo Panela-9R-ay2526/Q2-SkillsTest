@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Test</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- BOOTSTRAP 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+<!--Hero Section-->
+<nav class="navbar navbar-expand-sm navbar-light bg-secondary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+            <img src="OBMC 60 Icon_Circle (1).png" alt="logo" height="50px" width="">
+        </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mynavbar">
+       <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+            <li class="nav-item"> <a class="nav-link" href="index.html" target="_self">Enroll Now</a></li>
+        </ul>
+        <form class="d-flex">
+            <input class="form-control me-2" type="text" placeholder="Search">
+            <button class="btn btn-warning" type="button">Search</button>
+        </form>
+    </div>
+</nav>
+<!--End of Hero Section-->
+<div class="container-fluid mt-3">
+    <!-- Content -->
+         <div class="container p-5 mt-3 bg-primary text-light">
+        <h3>OBMC Student Enrollment Form </h3>
+        <p>
+        Fill out the form below to enroll for the upcoming school year.
+        </p>
+    </div>
+<!-- Form -->
+ <div class="container bg-primary p-3 mt-3 mb-3 rounded" id="responsive-form" style="width: 80%;">
+    <h2 class="text-light">Student Information</h2>
+    <form>
+<!-- ROW 1 -->
+    <div class="row align-items-center g-3">
+    <!-- First Name -->
+        <div class="col-md-auto col-lg-6">
+            <label class="form-label" for="inputName" style="color:azure;" >First Name</label>
+            <input type="fname" class="form-control" id="inputName" placeholder="First Name">
+        </div>
+    <!-- Last Name -->
+        <div class="col-md-auto col-lg-6">
+        <label class="form-label" for="inputLname" style="color:azure;">Last Name</label>
+        <input type="lname" class="form-control" id="inputLname" placeholder="Last Name">
+        </div>
+    </div>
+    <!-- Row 2 -->
+    <div class="row align-items-center g-3">
+    <!-- Birthdate -->
+         <div class="form-check col-md-auto col-lg-4">
+            <label class="form-label" label for="birthday" style="color:azure;">Birthday</label>
+            <input type="date" class="form-control" id="birthday" name="birthday">
+        </div>
+    <!-- CHECKBOX -->
+        <div class="form-check col-md-auto col-lg-4">
+            <label class="form-label" label for="gender" style="color:azure;">Gender</label>
+            <select id="gender" name="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            </select>
+        </div>
+         <div class="form-check col-md-auto col-lg-4">
+            <label class="form-label" label for="gradelevel" style="color:azure;">Grade Level</label>
+            <select id="gender" name="gender">
+            <option value="7">Grade 7</option>
+            <option value="8">Grade 8</option>
+            <option value="9">Grade 9</option>
+            <option value="10">Grade 10</option>
+            </select>
+        </div>
+    </div>
+    <br>
+    <!-- Row 3 -->
+         <h2 class="text-light">Contact Details</h2>
+         <div class="form-check">
+            <label class="form-label" for="inputEmail" style="color:azure;">Email</label>
+            <input type="email" class="form-control" id="inputEmail" placeholder="student@example.com">
+        </div>
+         <div class="form-check">
+            <label class="form-label" for="inputNumber" style="color:azure;">Contact Number</label>
+            <input type="number" class="form-control" id="inputNumber" placeholder="0912-345-6789">
+        </div>
+    <br>
+    <!-- Row 4 -->
+         <h2 class="text-light">Other Information</h2>
+        <p style="color:azure">Mode of Learning</p>
+        <div class="form-check">
+            <input type="radio" id="Online" name="mode_of_learning" value="ONLINE">
+            <label for="Online" style="color:azure">Online</label><br>
+            <input type="radio" id="F2F" name="mode_of_learning" value="F2F">
+            <label for="F2F" style="color:azure">Face-to-Face</label><br>
+        </div> 
+        <div class="form-check">
+        <input type="checkbox" id="confirmation" name="confirmation" value="confirmation">
+        <label for="confirmation" style="color:azure"> I confirm that the information provided is true and complete.</label>
+        </div>
+        <br>
+        <!-- BUTTON -->
+        <button type="submit" class="btn btn-warning" style="color:azure;">Submit Enrollment</button>
+    </div>
+</form>
+</div>
+<br>
+<br>
+<br>
+<!-- Footer -->
+<footer class="text-center py-3 bg-secondary text-dark mt-auto fixed-bottom">
+    &copy; 2026 Copyright
+</footer>
+</body>
+</html>
